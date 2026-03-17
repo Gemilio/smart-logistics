@@ -1,0 +1,15 @@
+{
+  "name": "services-livraisons",
+  "version": "1.0.0",
+  "description": "Smart-Logistics - Service Livraisons (GraphQL + MongoDB)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "@apollo/server": "^4.10.4",
+    "graphql": "^16.8.1",
+    "mongoose": "^8.4.0"
+  }
+}
